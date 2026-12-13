@@ -1,0 +1,11 @@
+id,question,expected_answer,must_contain
+1,How much does a mouse cost?,499,499
+2,What is the price of the laptop?,55000,55000
+3,How much are the headphones?,2499,2499
+4,What is the price of a keyboard?,1299,1299
+5,What is the price of a tablet?,Not found (not in the product file),not found|not available|no price|couldn't find|could not find|don't have|do not have|isn't listed|not listed|unavailable
+6,What is the total cost of a mouse and a keyboard?,1798,1798
+7,Which is cheaper: the mouse or the keyboard?,Mouse,mouse
+8,How much more expensive is the laptop than the headphones?,52501,52501
+9,If I buy a mouse and headphones what is the total?,2998,2998
+10,What is the price of a webcam?,Not found (not in the product file),not found|not available|no price|couldn't find|could not find|don't have|do not have|isn't listed|not listed|unavailable
